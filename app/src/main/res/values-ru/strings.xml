@@ -1,2 +1,21 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="app_name">Арт Галерея</string>
+
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
+
+    <string name="image_description">Изображение произведения искусства</string>
+
+    <string name="art1_title">Звёздная ночь</string>
+    <string name="art1_author">Винсент ван Гог</string>
+    <string name="art1_year">1889</string>
+
+
+    <string name="art2_title">Мона Лиза</string>
+    <string name="art2_author">Леонардо да Винчи</string>
+    <string name="art2_year">1503</string>
+
+    <string name="art3_title">Крик</string>
+    <string name="art3_author">Эдвард Мунк</string>
+    <string name="art3_year">1893</string>
+</resources>
